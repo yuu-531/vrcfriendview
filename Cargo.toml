@@ -1,0 +1,8 @@
+[workspace]
+members = ["crates/domain", "crates/app-core", "crates/adapters", "crates/vrcfriendview"]
+default-members = ["crates/vrcfriendview"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"

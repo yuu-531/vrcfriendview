@@ -1,0 +1,17 @@
+/target/
+
+# Local profiles, configuration, and VRChat logs.
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+*.settings.txt
+*.contact.txt
+*.accounts/
+vrcfriendview-settings.txt
+vrcfriendview-settings.contact.txt
+output_log_*.txt
+.env
+.env.*

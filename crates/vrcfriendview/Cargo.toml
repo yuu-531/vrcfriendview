@@ -1,0 +1,9 @@
+[package]
+name = "vrcfriendview"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+domain = { path = "../domain" }
+app-core = { path = "../app-core" }
+adapters = { path = "../adapters" }

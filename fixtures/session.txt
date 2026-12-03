@@ -1,0 +1,20 @@
+# Fake input data for development
+friend usr_demo-friend offline
+friend usr_demo-friend private
+expect-save world unconfirmed
+world wrld_demo-one
+expect-save world added
+expect-save world already-saved
+world-changing
+expect-save world unconfirmed
+world wrld_demo-two
+expect-save world added
+avatar avtr_demo-one
+expect-save avatar added
+avatar-changing
+expect-save avatar unconfirmed
+avatar avtr_demo-two
+expect-save avatar added
+disconnect
+expect-save avatar unconfirmed
+expect-save world already-saved

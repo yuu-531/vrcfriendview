@@ -1,0 +1,8 @@
+[package]
+name = "adapters"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+domain = { path = "../domain" }
+app-core = { path = "../app-core" }

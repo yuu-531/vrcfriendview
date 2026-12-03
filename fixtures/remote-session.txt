@@ -1,0 +1,21 @@
+# Normalized offline observations based on VRCX request and pipeline fields.
+remote-connect
+remote-snapshot usr_self avtr_first usr_example=wrld_sample:12345 usr_removed=offline
+expect-save avatar added
+friend-location usr_example private
+friend-offline usr_example
+friend-online usr_example -
+user-update usr_self avtr_second
+expect-save avatar unconfirmed
+remote-avatar-confirmed usr_self avtr_first
+expect-save avatar unconfirmed
+remote-avatar-confirmed usr_self avtr_second
+expect-save avatar added
+expect-save avatar already-saved
+remote-disconnect
+expect-save avatar unconfirmed
+remote-connect
+remote-snapshot usr_self - usr_example=offline
+expect-save avatar unconfirmed
+remote-avatar-confirmed usr_self avtr_third
+expect-save avatar added
